@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Purement Restaurant</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Montserrat, sans-serif;background:#f4f4f4;color:#111}
+
+header{
+  display:flex;justify-content:space-between;align-items:flex-start;
+  padding:40px 8%;background:#efefef;
+}
+
+.logo small{
+  display:block;font-size:12px;letter-spacing:2px;margin-bottom:8px;color:#555
+}
+
+.logo{
+  font-size:64px;font-weight:600;letter-spacing:3px;
+}
+
+nav{
+  text-align:right;font-size:14px;line-height:1.9;
+}
+nav a{display:block;text-decoration:none;color:#111}
+nav a:hover{text-decoration:underline}
+
+.hero{
+  height:70vh;
+  background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+}
+
+.section{
+  padding:80px 8%;background:#efefef;
+}
+
+.two-col{
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+}
+
+.big-title{
+  font-size:72px;font-weight:500;letter-spacing:2px;margin-bottom:20px;
+}
+
+.text{
+  font-size:15px;max-width:420px;line-height:1.7;
+}
+
+.link-btn{
+  display:inline-block;margin-top:20px;
+  text-decoration:underline;color:#111;font-weight:500;
+}
+
+.gallery{
+  display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px;padding:60px 8%;background:#efefef;
+}
+.gallery img{width:100%;height:260px;object-fit:cover}
+
+.about-section{
+  background:#a6a874;
+  padding:100px 8%;
+}
+.about-grid{
+  display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;
+}
+.about-title{
+  font-size:72px;font-weight:500;line-height:1.1;
+}
+.about-text{max-width:420px;line-height:1.7}
+
+footer{
+  background:#e8e8e8;padding:80px 8%;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:start;
+}
+.footer-logo{font-size:48px;font-weight:600}
+.credit{
+  margin-top:40px;font-size:13px;color:#555
+}
+
+@media(max-width:900px){
+  .two-col,.about-grid,.footer-grid{grid-template-columns:1fr}
+  .logo{font-size:42px}
+  .big-title,.about-title{font-size:42px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<small>EXAMPLE BY LUCKY</small>
+PUREMENT
+</div>
+<nav>
+<a href="#">HOME</a>
+<a href="#">MENU</a>
+<a href="#">ABOUT</a>
+<a href="#">CONTACT</a>
+<a href="#">BOOK A TABLE</a>
+</nav>
+</header>
+
+<section class="hero"></section>
+
+<section class="section">
+<div class="two-col">
+<div>
+<div class="big-title">OUR MENU</div>
+</div>
+<div>
+<p class="text">We craft dishes using premium ingredients and modern techniques. Each plate is designed to deliver a refined dining experience in a contemporary atmosphere.</p>
+<a class="link-btn" href="#">EXPLORE MENU</a>
+</div>
+</div>
+</section>
+
+<section class="gallery">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1200&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1200&auto=format&fit=crop">
+</section>
+
+<section class="about-section">
+<div class="about-grid">
+<div class="about-title">IT'S ALWAYS MORE THAN GOOD FOOD</div>
+<div>
+<p class="about-text">Our restaurant blends modern design, warm ambience, and carefully curated dishes to create an experience beyond dining. From lighting to plating, every detail is crafted to perfection.</p>
+<a class="link-btn" href="#">ABOUT US</a>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-grid">
+<div>
+<div class="footer-logo">PUREMENT</div>
+<p>Brasserie & Bar</p>
+</div>
+<div>
+<p>A: Your Restaurant Address</p>
+<p>T: +91 XXXXX XXXXX</p>
+</div>
+<div style="text-align:right">
+<p>HOME</p>
+<p>MENU</p>
+<p>ABOUT</p>
+<p>CONTACT</p>
+<p>BOOK A TABLE</p>
+</div>
+</div>
+
+<div class="credit">Example by Lucky Pal</div>
+</footer>
+
+</body>
+</html>
